@@ -44,7 +44,7 @@ See how our Datacenter Proxies work and suit diverse business requirements, as e
  [![](https://img.youtube.com/vi/0LhUA5nChZk/0.jpg)](https://www.youtube.com/watch?v=0LhUA5nChZk)
   
 ## Getting started
-<br> 1. [Create an Oxylabs account](https://dashboard.oxylabs.io/registration)
+<br> 1. [Create an Oxylabs account](https://dashboard.oxylabs.io/registration?utm_source=github&utm_medium=referral&utm_content=datacenter-proxies&groupid=877)
 <br> 2. Choose Datacenter Proxies as the desired product
 <br> 3. Get contacted by our team and set up your proxies
 <br> 4. Start scraping
@@ -64,4 +64,4 @@ See how our Datacenter Proxies work and suit diverse business requirements, as e
 
 ## Contacts
 
-If you have questions or need support, reach out to us at support@oxylabs.io, or through live chat, accessible via [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/), or join our [Discord community](https://discord.gg/Pds3gBmKMH). For enterprise-related inquiries, contact your dedicated account manager.
+If you have questions or need support, reach out to us at support@oxylabs.io, or through live chat, accessible via [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=datacenter-proxies&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). For enterprise-related inquiries, contact your dedicated account manager.

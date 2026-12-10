@@ -11,14 +11,25 @@
    
 </p>
 
-<h2 align="center">
+<h1 align="center">
   Oxylabs Datacenter Proxies
-</h2>
+</h1>
 
 <p align="center">
-As of now, Datacenter Proxy pool covers 82 locations and consists of 2M+ proxies (currently the largest pool in the market). 
+The Datacenter Proxy pool covers 188 countries and consists of 2M+ proxies, with 99.9% uptime and a 99.9% success rate.
   
 </p>
+
+## What are datacenter proxies?
+
+Datacenter proxies are IP addresses hosted in data centres rather than assigned by a home internet
+provider. They are not tied to a household connection, which is exactly what makes them fast and
+inexpensive — and also what makes them easier for a target to recognise as infrastructure.
+
+That trade is the whole decision. For speed, volume and cost on sites that do not scrutinise the
+address, datacenter proxies win comfortably. For targets that do, [Residential Proxies](https://oxylabs.io/products/residential-proxy-pool?utm_source=github&utm_medium=referral&utm_content=datacenter-proxies&groupid=877)
+are the better fit. Oxylabs' datacenter pool covers 2M+ IPs across 188 countries with 99.9% uptime
+and a 99.9% success rate.
 
 ## Navigation key
 
@@ -27,6 +38,11 @@ As of now, Datacenter Proxy pool covers 82 locations and consists of 2M+ proxies
 - [Getting started](#getting-started)
 - [Integrations](#integrations)
 - [Contacts](#contacts)
+- [What are datacenter proxies?](#what-are-datacenter-proxies)
+- [Practical use cases](#practical-use-cases)
+- [Why choose Oxylabs?](#why-choose-oxylabs)
+- [FAQ](#faq)
+- [Learn more](#learn-more)
 
 ## Features
 
@@ -37,7 +53,7 @@ As of now, Datacenter Proxy pool covers 82 locations and consists of 2M+ proxies
 
 ## How Datacenter Proxies work
 
-[Datacenter proxies](https://medium.com/@oxylabs.io/top-14-datacenter-proxy-providers-for-2025-54086b2463c8) are private proxies that are not affiliated with an Internet Service Provider (ISP). Datacenter proxies come from a secondary corporation and provide you with a private IP authentication and a high anonymity level: their main benefit - rapid response times. 
+[Datacenter proxies](https://oxylabs.io/products/datacenter-proxies?utm_source=github&utm_medium=referral&utm_content=datacenter-proxies&groupid=877) are private proxies that are not affiliated with an Internet Service Provider (ISP). Datacenter proxies come from a secondary corporation and provide you with a private IP authentication and a high anonymity level: their main benefit - rapid response times. 
 
 See how our Datacenter Proxies work and suit diverse business requirements, as explained by our Product Owner Nedas:
   
@@ -61,6 +77,60 @@ See how our Datacenter Proxies work and suit diverse business requirements, as e
 - [Shell](https://github.com/oxylabs/product-integrations/tree/master/datacenter-proxies/Shell)
 
 
+
+## Practical use cases
+
+| Use case | Why datacenter fits |
+| --- | --- |
+| High-volume scraping | Throughput at the lowest cost per request |
+| Price monitoring | Frequent, repeated checks on many SKUs |
+| SEO and SERP tracking | Fast, geo-targeted queries at scale |
+| Market research | Large crawls where speed matters more than stealth |
+| Load and uptime testing | Requests from many distinct addresses |
+| Brand protection | Wide sweeps across marketplaces and listings |
+
+## Why choose Oxylabs?
+
+- **A datacenter pool built for speed:** 2M+ datacenter IPs across 188 countries, with 99.9% uptime and a 99.9% success rate.
+- **Protocols you already use:** HTTP, HTTPS and SOCKS5, authenticated with a username and password or by whitelisting your IP.
+- **Unlimited bandwidth on per-IP plans:** datacenter and ISP proxies bill per IP under a fair usage policy, so traffic is not metered.
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/pricing/datacenter-proxies?utm_source=github&utm_medium=referral&utm_content=datacenter-proxies&groupid=877).
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+
+## FAQ
+
+### What is the difference between datacenter and residential proxies?
+
+The origin of the address. Datacenter IPs come from servers, residential IPs from real home
+connections. Datacenter is faster and cheaper; residential is less conspicuous to the target.
+
+### Shared or dedicated?
+
+Dedicated gives you sole use of an address, which matters when reputation or a long session does.
+Shared costs less and suits stateless, high-volume work.
+
+### How many concurrent sessions can I run?
+
+Up to 100 per IP under the standard allowance, which drops to 10 after the plan's traffic threshold.
+
+### Is bandwidth metered?
+
+Not on pay-per-IP plans, which include unlimited bandwidth under a fair usage policy. Pay-per-GB
+plans bill for traffic used.
+
+### Which protocols are supported?
+
+HTTP, HTTPS and SOCKS5 — prefix the entry point with `socks5h://` for SOCKS5.
+
+## Learn more
+
+- [Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies?utm_source=github&utm_medium=referral&utm_content=datacenter-proxies&groupid=877)
+- [Datacenter Proxies documentation](https://developers.oxylabs.io/products/proxies/datacenter-proxies?utm_source=github&utm_medium=referral&utm_content=datacenter-proxies&groupid=877)
+- [Pricing](https://oxylabs.io/pricing/datacenter-proxies?utm_source=github&utm_medium=referral&utm_content=datacenter-proxies&groupid=877)
+- [Integrations and code examples](https://oxylabs.io/resources/integrations?utm_source=github&utm_medium=referral&utm_content=datacenter-proxies&groupid=877)
+- [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=datacenter-proxies&groupid=877)
 
 ## Contacts
 
